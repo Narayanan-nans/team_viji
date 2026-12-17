@@ -1,0 +1,48 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & logs
+.env
+*.log
+*.tmp
+
+# Frontend & Android build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.emulator/
+frontend/.npm-cache/
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+frontend/android/.cxx/
+*.apk
+*.aab
+
+# Generated data, databases & trained model binaries
+test-data/
+data/app.db
+data/**/*.csv
+data/**/*.joblib
+data/**/*.json
+!data/.gitkeep
+mf_tcan_system/dataset/*.csv
+mf_tcan_system/models/*.pt
+mf_tcan_system/models/*.joblib
+*.zip
+
+# Office lock files & OS / IDE junk
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

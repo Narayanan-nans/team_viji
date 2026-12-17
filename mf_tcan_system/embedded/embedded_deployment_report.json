@@ -1,0 +1,38 @@
+{
+  "target_mcu": "ESP32-D0WD-V3 (240 MHz Dual-Core, 520 KB SRAM, 4 MB Flash)",
+  "deployment_status": "HYBRID ARCHITECTURE VERIFIED / ON-DEVICE TFLM PENDING: Laptop-based real-time MF-TCAN inference with ESP32 50 Hz sensor acquisition and OLED/buzzer feedback is fully implemented. INT8 weight quantization and lightweight MFTCAN-Tiny were evaluated on host CPU; direct on-chip ESP32 TFLite-Micro flashing requires compiling esp-tflite-micro with ESP-NN kernels and has NOT been benchmarked on-chip yet.",
+  "tflm_op_compatibility": {
+    "Conv1D_Dilated": "Supported (via 2D Conv with height=1 and dilation_w in TFLM)",
+    "BatchNorm": "Folded into Conv1D weights during export",
+    "ReLU_Sigmoid_Tanh_Softmax": "Supported natively in TFLM",
+    "GlobalAvgPool_Mean": "Supported natively in TFLM",
+    "LayerNorm": "Requires decomposition into Mean/Sub/Mul/Rsqrt ops or replacement with BatchNorm",
+    "Elementwise_Gated_Fusion": "Supported (Add/Mul/Sub)"
+  },
+  "full_mf_tcan": {
+    "params": 66648,
+    "macs": 8125568,
+    "fp32_size_kb": 260.34,
+    "int8_size_kb": 71.57,
+    "estimated_esp32_arena_kb": 185.0,
+    "fp32_accuracy": 1.0,
+    "int8_accuracy": 1.0,
+    "accuracy_drop": 0.0,
+    "fp32_macro_f1": 1.0,
+    "int8_macro_f1": 1.0,
+    "host_cpu_latency_ms": 13.337
+  },
+  "mf_tcan_tiny": {
+    "params": 17102,
+    "macs": 2202528,
+    "fp32_size_kb": 66.8,
+    "int8_size_kb": 20.07,
+    "estimated_esp32_arena_kb": 62.0,
+    "fp32_accuracy": 1.0,
+    "int8_accuracy": 1.0,
+    "accuracy_drop": 0.0,
+    "fp32_macro_f1": 1.0,
+    "int8_macro_f1": 1.0,
+    "host_cpu_latency_ms": 3.226
+  }
+}

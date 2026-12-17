@@ -1,0 +1,619 @@
+{
+  "provenance": "SYNTHETIC / FABRICATED PIPELINE-VERIFICATION DATASET (Clearly separated from real hardware MPU6050 + HX711 captures)",
+  "dataset_metadata": {
+    "provenance": "SYNTHETIC / FABRICATED PIPELINE-VERIFICATION DATASET (Clearly separated from real hardware MPU6050 + HX711 captures)",
+    "exercise_type": "elbow_flexion",
+    "sample_rate_hz": 50,
+    "n_participants": 12,
+    "reps_per_class_per_participant": 12,
+    "total_repetitions": 576,
+    "total_samples": 86400,
+    "classes": [
+      "Correct_Form",
+      "Incomplete_ROM",
+      "Too_Fast",
+      "Wrong_Form"
+    ],
+    "resistance_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "seed": 42
+  },
+  "split_info": {
+    "train_participants": [
+      "SYN_P01",
+      "SYN_P02",
+      "SYN_P03",
+      "SYN_P04",
+      "SYN_P05",
+      "SYN_P06",
+      "SYN_P07",
+      "SYN_P08"
+    ],
+    "val_participants": [
+      "SYN_P09",
+      "SYN_P10"
+    ],
+    "test_participants": [
+      "SYN_P11",
+      "SYN_P12"
+    ],
+    "train_windows_raw": 384,
+    "train_windows_augmented": 1152,
+    "val_windows": 96,
+    "test_windows": 96
+  },
+  "best_model": "SVM",
+  "models": {
+    "SVM": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Correct_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Incomplete_ROM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Too_Fast": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Wrong_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "report_text": "                precision    recall  f1-score   support\n\n  Correct_Form     1.0000    1.0000    1.0000        24\nIncomplete_ROM     1.0000    1.0000    1.0000        24\n      Too_Fast     1.0000    1.0000    1.0000        24\n    Wrong_Form     1.0000    1.0000    1.0000        24\n\n      accuracy                         1.0000        96\n     macro avg     1.0000    1.0000    1.0000        96\n  weighted avg     1.0000    1.0000    1.0000        96\n",
+      "inference_time_ms": 0.26788750001287553,
+      "training_time_s": 0.07677859999239445,
+      "model_size_kb": 123.9384765625,
+      "trainable_params": 13992,
+      "memory_mb": 0.4236178398132324
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Correct_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Incomplete_ROM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Too_Fast": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Wrong_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "report_text": "                precision    recall  f1-score   support\n\n  Correct_Form     1.0000    1.0000    1.0000        24\nIncomplete_ROM     1.0000    1.0000    1.0000        24\n      Too_Fast     1.0000    1.0000    1.0000        24\n    Wrong_Form     1.0000    1.0000    1.0000        24\n\n      accuracy                         1.0000        96\n     macro avg     1.0000    1.0000    1.0000        96\n  weighted avg     1.0000    1.0000    1.0000        96\n",
+      "inference_time_ms": 52.309279999826686,
+      "training_time_s": 0.3612103999912506,
+      "model_size_kb": 226.0400390625,
+      "trainable_params": 1616,
+      "memory_mb": 0.662226676940918
+    },
+    "1D CNN": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Correct_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Incomplete_ROM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Too_Fast": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Wrong_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "report_text": "                precision    recall  f1-score   support\n\n  Correct_Form     1.0000    1.0000    1.0000        24\nIncomplete_ROM     1.0000    1.0000    1.0000        24\n      Too_Fast     1.0000    1.0000    1.0000        24\n    Wrong_Form     1.0000    1.0000    1.0000        24\n\n      accuracy                         1.0000        96\n     macro avg     1.0000    1.0000    1.0000        96\n  weighted avg     1.0000    1.0000    1.0000        96\n",
+      "inference_time_ms": 0.4945125001540873,
+      "training_time_s": 8.3492957999988,
+      "model_size_kb": 111.7431640625,
+      "trainable_params": 26500,
+      "macs": 1416832,
+      "memory_mb": 1.006536865234375
+    },
+    "MF-TCAN": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "per_class": {
+        "Correct_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Incomplete_ROM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Too_Fast": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        },
+        "Wrong_Form": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 24
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24
+        ]
+      ],
+      "report_text": "                precision    recall  f1-score   support\n\n  Correct_Form     1.0000    1.0000    1.0000        24\nIncomplete_ROM     1.0000    1.0000    1.0000        24\n      Too_Fast     1.0000    1.0000    1.0000        24\n    Wrong_Form     1.0000    1.0000    1.0000        24\n\n      accuracy                         1.0000        96\n     macro avg     1.0000    1.0000    1.0000        96\n  weighted avg     1.0000    1.0000    1.0000        96\n",
+      "inference_time_ms": 2.7452574999188073,
+      "training_time_s": 53.37720190000255,
+      "model_size_kb": 289.4638671875,
+      "trainable_params": 66648,
+      "macs": 8125568,
+      "memory_mb": 2.02545166015625
+    }
+  },
+  "mftcan_multi_seed": [
+    {
+      "seed": 42,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "seed": 77,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "seed": 123,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "mftcan_group_cv": [
+    {
+      "fold": 1,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 2,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 3,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "fold": 4,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "ablation_architecture": {
+    "1D CNN": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "params": 26500
+    },
+    "Basic TCN": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "params": 52980
+    },
+    "TCN + Temporal Attn": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "params": 54581
+    },
+    "TCN + Multimodal Fusion": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "params": 63100
+    },
+    "Complete MF-TCAN": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "params": 66648
+    }
+  },
+  "ablation_modality": {
+    "MPU6050 Only": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "Load Cell Only": {
+      "accuracy": 0.9583333333333334,
+      "macro_f1": 0.9583333333333333
+    },
+    "MPU6050 + Load Cell (MF-TCAN)": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "window_length_study": {
+    "100_samples_2.0s": {
+      "window_size": 100,
+      "duration_s": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "150_samples_3.0s": {
+      "window_size": 150,
+      "duration_s": 3.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "200_samples_4.0s": {
+      "window_size": 200,
+      "duration_s": 4.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "mftcan_interpretability": {
+    "mean_motion_gate": 0.5069781541824341,
+    "mean_force_gate": 0.4930218458175659,
+    "per_class_motion_gate": {
+      "Correct_Form": 0.4909871816635132,
+      "Incomplete_ROM": 0.5311207175254822,
+      "Too_Fast": 0.5275369882583618,
+      "Wrong_Form": 0.4782676100730896
+    },
+    "per_class_force_gate": {
+      "Correct_Form": 0.5090128183364868,
+      "Incomplete_ROM": 0.4688792824745178,
+      "Too_Fast": 0.4724630117416382,
+      "Wrong_Form": 0.5217323899269104
+    }
+  },
+  "dl_history": {
+    "cnn_1d": {
+      "train_loss": [
+        0.7436275589797232,
+        0.14093687426712778,
+        0.05433844350692299,
+        0.02384578648747669,
+        0.013639728318796389,
+        0.008843136543873698,
+        0.010490817464111993,
+        0.01925789177767001,
+        0.010733751030380113,
+        0.005504577509580283,
+        0.004020466349579187,
+        0.007008407631979531,
+        0.009362208935069956,
+        0.030373212236251373,
+        0.006115074508771714,
+        0.004307608822677543,
+        0.0035599006247745515,
+        0.0029699278756096545,
+        0.002504255820693086,
+        0.001830423064044832
+      ],
+      "val_loss": [
+        0.21111221611499786,
+        0.01631467044353485,
+        0.006933881435543299,
+        0.0024619430769234896,
+        0.0010272053768858314,
+        0.0008636158891022205,
+        0.000787604134529829,
+        0.0006271502352319658,
+        0.00031698145903646946,
+        0.00020525844593066722,
+        9.797898383112624e-05,
+        0.00015215409803204238,
+        0.014125858433544636,
+        0.007188533898442984,
+        7.621419354109094e-05,
+        8.538585825590417e-05,
+        5.556532050832175e-05,
+        4.6797958930255845e-05,
+        3.588199979276396e-05,
+        2.3382153813145123e-05
+      ],
+      "train_acc": [
+        0.9105902777777778,
+        0.9921875,
+        0.9939236111111112,
+        0.9991319444444444,
+        1.0,
+        1.0,
+        1.0,
+        0.9956597222222222,
+        0.9973958333333334,
+        1.0,
+        1.0,
+        0.9991319444444444,
+        0.9982638888888888,
+        0.9904513888888888,
+        0.9991319444444444,
+        1.0,
+        0.9991319444444444,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "val_acc": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "mf_tcan": {
+      "train_loss": [
+        0.5521390293207433,
+        0.0752308724137644,
+        0.05675340914684865,
+        0.012898215868820747,
+        0.04610813080216758,
+        0.00868149395682849,
+        0.004034198652435508,
+        0.002523319182930411,
+        0.0024003163028586036,
+        0.002080228296108544,
+        0.0027710944474771773,
+        0.0018093278566892776,
+        0.0010872767727252925,
+        0.0011743535362458918,
+        0.0441355545048686,
+        0.0015300543697473283,
+        0.0017243134007003391,
+        0.001239177530806046,
+        0.0008936936076982723,
+        0.000860120475812841,
+        0.001061337753627514,
+        0.002309064191952833,
+        0.00031637403117201757
+      ],
+      "val_loss": [
+        0.12152653932571411,
+        0.01727810688316822,
+        0.0045887925662100315,
+        0.0018606596859171987,
+        0.005564352497458458,
+        0.0007254166412167251,
+        0.000442640419350937,
+        0.00030100843287073076,
+        0.00021142157493159175,
+        0.00015545157657470554,
+        0.0001222802238771692,
+        8.975999662652612e-05,
+        6.978921737754717e-05,
+        5.457872248371132e-05,
+        0.00022406032076105475,
+        6.336862134048715e-05,
+        4.120571247767657e-05,
+        3.097151784459129e-05,
+        2.46685158344917e-05,
+        2.0149855117779225e-05,
+        1.6737561963964254e-05,
+        1.400821111019468e-05,
+        1.233806960954098e-05
+      ],
+      "train_acc": [
+        0.8802083333333334,
+        0.9973958333333334,
+        0.9904513888888888,
+        0.9973958333333334,
+        0.9939236111111112,
+        0.9991319444444444,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9921875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9991319444444444,
+        1.0
+      ],
+      "val_acc": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

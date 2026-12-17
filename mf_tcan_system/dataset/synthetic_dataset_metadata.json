@@ -1,0 +1,21 @@
+{
+  "provenance": "SYNTHETIC / FABRICATED PIPELINE-VERIFICATION DATASET (Clearly separated from real hardware MPU6050 + HX711 captures)",
+  "exercise_type": "elbow_flexion",
+  "sample_rate_hz": 50,
+  "n_participants": 12,
+  "reps_per_class_per_participant": 12,
+  "total_repetitions": 576,
+  "total_samples": 86400,
+  "classes": [
+    "Correct_Form",
+    "Incomplete_ROM",
+    "Too_Fast",
+    "Wrong_Form"
+  ],
+  "resistance_levels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "seed": 42
+}

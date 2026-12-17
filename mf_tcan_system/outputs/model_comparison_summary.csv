@@ -1,0 +1,5 @@
+Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Inference_Time_ms,Training_Time_s,Model_Size_KB,Trainable_Params,Memory_MB
+SVM,1.0,1.0,1.0,1.0,0.268,0.08,123.9,13992,0.42
+Random Forest,1.0,1.0,1.0,1.0,52.309,0.36,226.0,1616,0.66
+1D CNN,1.0,1.0,1.0,1.0,0.495,8.35,111.7,26500,1.01
+MF-TCAN,1.0,1.0,1.0,1.0,2.745,53.38,289.5,66648,2.03

@@ -1,0 +1,14 @@
+Model: Random Forest
+Dataset: SYNTHETIC / FABRICATED PIPELINE-VERIFICATION DATASET (Clearly separated from real hardware MPU6050 + HX711 captures)
+
+                precision    recall  f1-score   support
+
+  Correct_Form     1.0000    1.0000    1.0000        24
+Incomplete_ROM     1.0000    1.0000    1.0000        24
+      Too_Fast     1.0000    1.0000    1.0000        24
+    Wrong_Form     1.0000    1.0000    1.0000        24
+
+      accuracy                         1.0000        96
+     macro avg     1.0000    1.0000    1.0000        96
+  weighted avg     1.0000    1.0000    1.0000        96
+

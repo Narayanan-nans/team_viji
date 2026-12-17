@@ -1,0 +1,7 @@
+{
+  "appId": "com.physio.rehab",
+  "appName": "Vitalis",
+  "webDir": "dist",
+  "android": { "minWebViewVersion": 74 },
+  "server": { "androidScheme": "http" }
+}
